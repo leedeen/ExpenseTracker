@@ -2,7 +2,7 @@
   "name": "expensetracker",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://leedeen01.github.io/ExpenseTracker/",
+  "homepage": "https://leedeen.github.io/ExpenseTracker/",
   "type": "module",
   "scripts": {
     "dev": "vite",
